@@ -1,3 +1,5 @@
+
+
 # Deep Data Dive of Crime in Austin
 
 Our goal was to take an in-depth analysis into the crimes occurring in Austin, Texas. In addition to the overall crime spread of our city, we wanted to discover correlations between the Travis County zip codes and the demographics behind the crimes. 
@@ -48,7 +50,7 @@ One interesting trend we noticed during our exploration involves the sentiment a
 ### Challenges
 Every project comes with its own set of challenges. Time (or lack of) is a fairly universal one. We also encountered limits with the data, such as the Yelp API only allowing three reviews per business.
 
-Originally, we had planned to include more in-depth information about housing prices, family size, and median income, but we ran into complications involving the Zillow API and in aquiring additional market datasets.
+Originally, we had planned to include more in-depth information about housing prices, family size, and median income, but we ran into complications involving the Zillow API and in acquiring additional market datasets.
 
 The overall quality of the Yelp reviews was also called into question, as well as the Yelp business practices. We won't get into it here, but we do feel there is bias and a great deal of limitation using this interface. 
  
@@ -62,7 +64,3 @@ We feel that, given ample time, there are far more questions that can be answere
 Public annual crime records (2014 - 2016), crime demographics, and affordable housing information were all obtained from <a href="https://data.austintexas.gov/">data.austintexas.gov</a>. 
 
 Local business information and reviews obtained from the <a href="https://www.yelp.com/fusion">Yelp API</a>.
-
-
-
-
